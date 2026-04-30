@@ -1,0 +1,7 @@
+tensorflow>=2.15.0
+numpy
+opencv-python
+Pillow
+matplotlib
+scikit-learn
+bing-image-downloader

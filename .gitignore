@@ -1,0 +1,41 @@
+# Trained model (too large for GitHub — regenerate with train_model.py)
+*.keras
+*.h5
+
+# Dataset (regenerate with download_images.py)
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Misc
+*.log
+.env
